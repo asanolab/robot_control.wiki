@@ -14,6 +14,10 @@ https://qiita.com/rkoyama1623/items/de467c6b954a6df638c8
 
 
 # シリアル(Arduino)を認識できるようにする
+## 参考
+- https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl/
+- https://zenn.dev/axt/articles/770499e1e65a24
+
 ## kernelの確認
 kernelは，5.10.60.1 or later. が必要なので，uname -aで確認.   
 updateする場合は，powershell(管理者権限)で
@@ -38,10 +42,6 @@ BUSID  VID:PID    DEVICE                                                        
 ```
 sudo chmod 666 /dev/ttyACM0
 ```
-
-## 参考
-  - https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl/
-  - https://zenn.dev/axt/articles/770499e1e65a24
 
 
 
