@@ -20,7 +20,7 @@ https://qiita.com/rkoyama1623/items/de467c6b954a6df638c8
 
 ## Setup
 - windows11(10でもOK)
-- kernelは，5.10.60.1 or later. 
+- kernel 5.10.60.1 or later. 
 - WSL2
 - usbipd-win
 
