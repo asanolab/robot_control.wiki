@@ -18,8 +18,14 @@ https://qiita.com/rkoyama1623/items/de467c6b954a6df638c8
 - https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl/
 - https://zenn.dev/axt/articles/770499e1e65a24
 
-## kernelの確認
-kernelは，5.10.60.1 or later. が必要なので，uname -aで確認.   
+## Setup
+- windows11(10でもOK)
+- kernelは，5.10.60.1 or later. 
+- WSL2
+- usbipd-win
+
+### kernel
+kernelは，uname -aで確認.   
 updateする場合は，powershell(管理者権限)で
 ```
 wsl --update
