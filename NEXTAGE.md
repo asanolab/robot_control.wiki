@@ -1,2 +1,4 @@
+- NEXTAGE製品ページ
+  - https://nextage.kawadarobot.co.jp/product
 - NEXTAGEサポートサイト
   - https://nx-support.freshdesk.com
