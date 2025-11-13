@@ -4,7 +4,7 @@
 - NEXTAGEサポートサイト
   - https://nx-support.freshdesk.com
 
-# NEXTAGE使い方
+# NEXTAGE NXA使い方
 ## ロボット起動手順
 1. ロボットの電源を入れる（緑ボタン）　→　肩LEDが青に
 1. リセットボタン（青ボタン）　→　肩LEDが緑に。準備OK。
