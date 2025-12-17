@@ -1,3 +1,9 @@
+# Links
+## API
+- https://github.com/xArm-Developer/xArm-Python-SDK
+- https://github.com/xArm-Developer/xarm_ros
+- https://github.com/xArm-Developer/xarm_ros2
+
 # 初期設定
 - 接続・配線
   - 付属の接続マニュアル通りにつなげばOK.
