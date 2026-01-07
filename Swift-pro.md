@@ -1,15 +1,15 @@
 # Links
-- ファームウェア
-  - SwiftProForArduino 　←Swift Pro Firmware
+- Firmware
+  - SwiftProForArduino
     - https://github.com/uArm-Developer/SwiftProForArduino
-- ROS API
-  - RosForSwiftAndSwiftPro　←ROS packages for swiftpro and swift
+- ROS API (ROS packages for swift/swiftpro)
+  - RosForSwiftAndSwiftPro
     - https://github.com/uArm-Developer/RosForSwiftAndSwiftPro
-- python API
-  - uArm-Python-SDK　←	New python library for Swift, Swift Pro
+- python API (New python library for swift/swiftpro)
+  - uArm-Python-SDK
     - https://github.com/uArm-Developer/uArm-Python-SDK
-- C++ API
-  - uArm-SDK　←C++ SDK for uArm (swift/swiftpro)
+- C++ API (C++ SDK for uArm swift/swiftpro)
+  - uArm-SDK
     - https://github.com/uArm-Developer/uArm-SDK
 
 - 参考情報
