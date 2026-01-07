@@ -3,6 +3,7 @@
 **UFACTORY**
 * [[xArm]]
 * [[Lite6]]
+* [[swift pro]]
 
 **Kawada**
 * [[NEXTAGE]]
