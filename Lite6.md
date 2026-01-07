@@ -1,5 +1,9 @@
+- Product
+  - https://www.ufactory.cc/lite-6-collaborative-robot/
 - マニュアル(pdf)
   - http://download.ufactory.cc/xarm/en/xArm%20User%20Manual.pdf?v=1578910898247
-- github
+- Github
   - xarm_ros
     - https://github.com/xArm-Developer/xarm_ros/tree/master 
+  - xArm-Developer
+    - https://github.com/xArm-Developer
