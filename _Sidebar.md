@@ -4,6 +4,7 @@
 * [[xArm]]
 * [[Lite6]]
 * [[swift pro]]
+* [[uArm Conveyor]]
 
 **Kawada**
 * [[NEXTAGE]]
