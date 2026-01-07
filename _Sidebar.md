@@ -1,12 +1,8 @@
 [[Home]]
-
-**UFACTORY**
 * [[xArm]]
 * [[Lite6]]
-
-**Kawada Robotics**
 * [[NEXTAGE]]
-
-**Franka Robitics**
 * [[Panda]]
 * [[FR3]]
+* [[open_manipulator_x]]
+* [[dobot_magician]]
