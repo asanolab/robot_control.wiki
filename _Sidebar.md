@@ -3,7 +3,7 @@
 **UFACTORY**
 * [[xArm]]
 * [[Lite6]]
-* [[swift pro]]
+* [[Swift pro]]
 * [[uArm Conveyor]]
 
 **Kawada**
