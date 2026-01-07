@@ -17,3 +17,6 @@
        - https://github.com/uArm-Developer/Controller/blob/master/doc/uArmController%20User%20Manual(Geek%20Edition)20181228V1.0.1.pdf
      - inoなど
        - https://github.com/uArm-Developer/Controller/tree/master
+
+# 開発ログ
+  - https://docs.google.com/document/d/1-Z3ziIRIRks23YBSswMrDuvJMlCm8p8e/edit?pli=1#heading=h.b3sn3bydnata
