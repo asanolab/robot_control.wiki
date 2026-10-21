@@ -13,6 +13,7 @@
 * [[NEXTAGE]]
 
 **Franka**
+* [[Desk]]
 * [[Panda]]
 * [[FR3]]
 
